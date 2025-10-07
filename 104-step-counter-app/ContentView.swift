@@ -9,14 +9,24 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+//        HStack {
+            
+            
+            VStack {
+                Text("🎉 You did it!!")
+                    .font(.largeTitle)
+                    .padding()
+                
+                VStack {
+                    Text("Progress")
+                        .font(.title)
+                    Text("Steps:\nCalories: \nGoal:")
+                } // End Progress VStack
+                
+            } // End Main VStack
+            .padding()
         }
-        .padding()
-    }
+//    }
 }
 
 #Preview {
